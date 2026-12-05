@@ -52,7 +52,7 @@
 - [SmolLM3 3B](https://rigrunsai.com/model/smollm3-3b/): Q4_K_M, 1.78 GiB, context 65536
 
 ## Hardware
-- [GeForce RTX 3060 12GB](https://rigrunsai.com/gpu/rtx-3060-12gb/): 12 GB GDDR, 360 GB/s. Buyer guide (updated 2026-11-23): measured llama.cpp speeds (Qwen3 8B 55.2 tok/s at 4K, 31.9 at 32K; Qwen3 14B 31.2 at 4K, 22.7 at 16K, Hardware Corner), 14B fits with ~16K context, 12GB vs 8GB (128-bit, ~240 GB/s) trap, used $344 eBay median vs $459.99 new (Nov 23), dual-3060 24 GB estimate ~10-14 tok/s on Qwen3 32B vs 35.1 measured on a 3090.
+- [GeForce RTX 3060 12GB](https://rigrunsai.com/gpu/rtx-3060-12gb/): 12 GB GDDR, 360 GB/s. Buyer guide (updated 2026-12-05): measured llama.cpp speeds (Qwen3 8B 55.2 tok/s at 4K, 31.9 at 32K; Qwen3 14B 31.2 at 4K, 22.7 at 16K, Hardware Corner), 14B fits with ~16K context, 12GB vs 8GB (128-bit, ~240 GB/s) trap, used $350 eBay median (344 sales) vs $399.99 new, a record low since Dec 4 (was $459.99 Aug-Nov); new now ~$50 over used (Dec 5), dual-3060 24 GB estimate ~10-14 tok/s on Qwen3 32B vs 35.1 measured on a 3090.
 - [GeForce RTX 3060 Ti](https://rigrunsai.com/gpu/rtx-3060-ti/): 8 GB GDDR, 448 GB/s
 - [GeForce RTX 3070](https://rigrunsai.com/gpu/rtx-3070/): 8 GB GDDR, 448 GB/s
 - [GeForce RTX 3080 10GB](https://rigrunsai.com/gpu/rtx-3080-10gb/): 10 GB GDDR, 760 GB/s
@@ -71,7 +71,7 @@
 - [GeForce RTX 5060 Ti 8GB](https://rigrunsai.com/gpu/rtx-5060-ti-8gb/): 8 GB GDDR7, 448 GB/s. Buyer guide (prices updated 2026-12-02): same-chip measured speeds (Qwen3 8B 69.2 tok/s at 4K, Llama 3.1 8B 83.2, Qwen3.5 9B 67.7), how much context 8 GB holds, 8GB vs 16GB at 2026-12-02 street prices ($519.99 vs $789.99 lowest new at Newegg via ComponentPrices, a $270 gap; eBay used medians $499 vs $748, GPU Sold 14 days to 2026-12-01; RTX 5060 $459.99, $60 less), vs RTX 5060 / used 3060 12GB
 - [GeForce RTX 5060 Ti 16GB](https://rigrunsai.com/gpu/rtx-5060-ti-16gb/): 16 GB GDDR, 448 GB/s. Buyer guide (prices updated 2026-12-02: $789.99 lowest new, $748 used eBay median; $270 over the 8GB): measured llama.cpp speeds (gpt-oss-20b 92.1 tok/s at 4K, 43.8 at 128K; Qwen3 14B 41.1 at 4K), 16GB vs 8GB, vs 4060 Ti 16GB / 5070 / 5070 Ti / used 3090
 - [GeForce RTX 5070](https://rigrunsai.com/gpu/rtx-5070/): 12 GB GDDR, 672 GB/s. Buyer guide (updated 2026-11-12): measured llama.cpp speeds (Qwen3 8B 85.8 tok/s at 4K, 43.6 at 32K; Qwen3 14B 54.2 at 4K, 40.6 at 16K, Hardware Corner), 12 GB holds up to 14B (Tight), gpt-oss-20b needs ~12.6 GiB and spills, $899.99 new (launch $549) vs $800 used eBay median; 5060 Ti 16GB $799.99 new is the better AI-first buy.
-- [GeForce RTX 5070 Ti](https://rigrunsai.com/gpu/rtx-5070-ti/): 16 GB GDDR, 896 GB/s. Buyer guide (updated 2026-10-27): measured llama.cpp speeds (gpt-oss-20b 156.0 tok/s at 4K and 66.6 at 128K, Qwen3 14B 74.3 at 4K), all inside our estimate ranges; vs 3090 / 5080 / 5060 Ti; what fits in 16 GB; 750 W PSU
+- [GeForce RTX 5070 Ti](https://rigrunsai.com/gpu/rtx-5070-ti/): 16 GB GDDR, 896 GB/s. Buyer guide (updated 2026-10-27; prices 2026-12-05: $1,299.99 new at Newegg vs $1,323 used eBay median, so new is the better buy): measured llama.cpp speeds (gpt-oss-20b 156.0 tok/s at 4K and 66.6 at 128K, Qwen3 14B 74.3 at 4K), all inside our estimate ranges; vs 3090 / 5080 / 5060 Ti; what fits in 16 GB; 750 W PSU
 - [GeForce RTX 5080](https://rigrunsai.com/gpu/rtx-5080/): 16 GB GDDR, 960 GB/s
 - [GeForce RTX 5090](https://rigrunsai.com/gpu/rtx-5090/): 32 GB GDDR, 1792 GB/s
 - [Radeon RX 6600](https://rigrunsai.com/gpu/rx-6600/): 8 GB GDDR6, 224 GB/s
